@@ -104,7 +104,7 @@ function story(){cur=null;document.title='自分のお話を考える紙';
  <p style="margin-top:10px"><b>まよったら、見つける物だけ変える：</b>　ボール　／　花　／　プレゼント　／　ともだち</p>`}
 function home(){
  const n=next();document.title='三毛ねこを作る 1日1ステップ';
- app.innerHTML=`<h1>三毛ねこを作る 1日1ステップ</h1>
+ app.innerHTML=`<div class="top" style="margin-bottom:0"><h1>三毛ねこを作る 1日1ステップ</h1><a class="btn" href="jiten/index.html">やりたいこと辞典 →</a></div>
  <section class="today"><img src="img/${n?'d'+p2(n.n)+'_end':'front'}.jpg" alt="${n?'今日できあがる形':'完成した猫'}"><div>${n?`<p class="daynum">つぎは ${n.n}日目</p><h2>${esc(n.title)}</h2><p class="sub"><b>今日はこれを作るよ。</b>左の絵ができあがり。</p><button class="main" onclick="go(${n.n})">はじめる</button>`:`<h2>三毛ねこのお話、ぜんぶ完成！</h2><p class="sub">好きな日をえらんで、色や形や動きを変えてもいい。</p>`}</div><figure><video src="video/goal.mp4" poster="img/front.jpg" id="goal" loop muted playsinline preload="none" aria-label="動く三毛ねこ"></video><button style="margin-top:8px;font-size:16px;padding:6px 14px" onclick="const g=document.getElementById('goal');g.paused?g.play():g.pause();this.textContent=g.paused?'▶ ゴールを動かす':'⏸ とめる'">▶ ゴールを動かす</button></figure></section>
  <input id="q" type="search" aria-label="やりたいことをさがす" placeholder="やりたいことをさがす（耳、コピー、回す、消えた）" value="${esc(q)}">
  <div class="tabs">${['ぜんぶ','かお','からだ','もよう','しあげ','うごき','あるく','おはなし','おと','はいけい','ひょうじょう','そうさ','こまった'].map(t=>`<button>${t}</button>`).join('')}</div><div id="list"></div>`;
